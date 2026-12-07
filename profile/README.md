@@ -11,7 +11,7 @@ Every repository under this organization contains **zero copyrighted assets**. T
 | Repository | Status | Description |
 |---|---|---|
 | [`core`](https://github.com/musicworld-rs/core) | Active | Core Rust engine (`mw-pxo`, `mw-core`), cross-platform desktop app (`mw-app`), and WebAssembly browser build (`mw-web`) |
-| `android` | Planned | Native Android app (Material 3 Expressive) wrapping `mw-core` and `mw-pxo` for touchscreen play with hardware haptics |
+| [`android`](https://github.com/musicworld-rs/android) | Active | Native Android app (Material 3 Expressive) wrapping `mw-core` and `mw-pxo` via Rust JNI for touchscreen play with hardware haptics and FLAC/SoundFont audio |
 
 ---
 
