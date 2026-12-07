@@ -4,6 +4,7 @@
   <p><strong>Independent, clean-room Rust preservation rewrite of <em>Music World</em> (Com2uS, 2007) — originally pre-installed on the LG Cookie / Cookie Fresh (GS290)</strong></p>
 
   <p>
+    <a href="https://musicworld-rs.github.io/play/"><img src="https://img.shields.io/badge/Play%20in%20Browser-WebAssembly-325EE6?style=for-the-badge&logo=webassembly&logoColor=white" alt="Play in Browser" /></a>
     <a href="https://github.com/musicworld-rs/android/releases/latest"><img src="https://img.shields.io/github/v/release/musicworld-rs/android?style=for-the-badge&logo=android&logoColor=white&label=Download%20Android%20APK&color=3DDC84" alt="Download Android APK" /></a>
     <a href="https://github.com/musicworld-rs/core/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/musicworld-rs/core/ci.yml?branch=main&style=for-the-badge&logo=rust&logoColor=white&label=Core%20CI" alt="Core CI" /></a>
     <a href="https://github.com/musicworld-rs/android/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/musicworld-rs/android/ci.yml?branch=main&style=for-the-badge&logo=kotlin&logoColor=white&label=Android%20CI" alt="Android CI" /></a>
@@ -22,6 +23,7 @@
 |---|---|---|---|
 | [**`core`**](https://github.com/musicworld-rs/core) | Windows · Linux · macOS · Web | Clean-room Rust engine (`mw-pxo`, `mw-core`), desktop app (`mw-app`), and WebAssembly browser build (`mw-web`) | [Getting Started](https://github.com/musicworld-rs/core/blob/main/docs/GETTING_STARTED.md) |
 | [**`android`**](https://github.com/musicworld-rs/android) | Android 8.0+ | Native **Material 3 Expressive** Android app wrapping `mw-core` + `mw-pxo` via Rust JNI with hardware haptics and FLAC/SoundFont audio | [**Latest APK**](https://github.com/musicworld-rs/android/releases/latest) |
+| [**`musicworld-rs.github.io`**](https://github.com/musicworld-rs/musicworld-rs.github.io) | Web (GitHub Pages) | Official project website and live client-side WebAssembly player (`mw-web`) — bring your own `MusicWorld.pxo` | [**Play Online**](https://musicworld-rs.github.io/play/) |
 
 ---
 
