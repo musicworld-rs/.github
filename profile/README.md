@@ -1,6 +1,6 @@
 # musicworld-rs
 
-An independent, clean-room Rust preservation project recreating **Music World** (Com2uS, 2009) — the rhythm game originally pre-installed on the **LG Cookie / Cookie Fresh (GS290)** feature phone.
+An independent, clean-room Rust preservation project recreating **Music World** (Com2uS, 2007) — the rhythm game originally pre-installed on the **LG Cookie / Cookie Fresh (GS290)** feature phone.
 
 Every repository under this organization contains **zero copyrighted assets**. To play, bring your own raw compressed `MusicWorld.pxo` (straight off an LG GS290) or `uncompressed.pxo`.
 
@@ -25,7 +25,7 @@ Every repository under this organization contains **zero copyrighted assets**. T
 
 ### Honest Notes & Limitations
 
-- **Gameplay & mechanic quirks:** While mechanics are mapped directly from the original binary, some edge-case interactions or device-specific quirks (such as modern high-polling-rate mice/touchscreens vs. the original 2009 resistive screen) may still behave slightly differently occasionally. If you spot anything off, please [report it in Issues](https://github.com/musicworld-rs/core/issues)!
+- **Gameplay & mechanic quirks:** While mechanics are mapped directly from the original binary, some edge-case interactions or device-specific quirks (such as modern high-polling-rate mice/touchscreens vs. the original LG GS290 resistive screen) may still behave slightly differently occasionally. If you spot anything off, please [report it in Issues](https://github.com/musicworld-rs/core/issues)!
 - **SoundFont MIDI accuracy:** Without hardware `.flac` recordings, live `.sf2` synthesis sounds close to the phone but is not 100% identical — the community GS290 SoundFont is a partial reconstruction and `rustysynth` differs from the phone's internal firmware synth DSP.
 - **WebAssembly frontend (`mw-web`):** Currently supports `.pxo` + optional `.sf2` MIDI drag-and-drop (hardware `.flac` drop support is not wired into the web build yet).
 - **Platform testing:** Primarily tested on Windows desktop and modern Chromium/Firefox browsers; macOS and Linux desktop reports and fixes are very welcome.
@@ -42,7 +42,7 @@ All code is licensed under **Apache-2.0**. Pull requests must never include copy
 
 ## Credits & Disclaimer
 
-- **Original Game:** *Music World* by **Com2uS** (2009) — credited team: Mingyu Kim, Jiyoung Shin, Hyungun Cho, and Sarah Choi.
+- **Original Game:** *Music World* by **Com2uS** (2007) — credited team: Mingyu Kim, Jiyoung Shin, Hyungun Cho, and Sarah Choi.
 - **Preservation, Reverse Engineering & Hardware Recordings:** **[Buu342](https://github.com/buu342)** ([Music World RE write-up](https://buu342.me/blog/projects/00-MusicWorldRE.html)).
 - **LG GS290 SoundFont:** **William B. Santos**, with ongoing refinements by **Buu342**.
 
