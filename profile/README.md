@@ -1,5 +1,10 @@
 # musicworld-rs
 
+[![Download Android APK](https://img.shields.io/github/v/release/musicworld-rs/android?style=for-the-badge&logo=android&logoColor=white&label=Download%20Android%20APK&color=3DDC84)](https://github.com/musicworld-rs/android/releases/latest)
+[![Core CI](https://img.shields.io/github/actions/workflow/status/musicworld-rs/core/ci.yml?branch=main&style=for-the-badge&logo=rust&logoColor=white&label=Core%20CI)](https://github.com/musicworld-rs/core/actions/workflows/ci.yml)
+[![Android CI](https://img.shields.io/github/actions/workflow/status/musicworld-rs/android/ci.yml?branch=main&style=for-the-badge&logo=kotlin&logoColor=white&label=Android%20CI)](https://github.com/musicworld-rs/android/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-5E35B1?style=for-the-badge&logo=apache&logoColor=white)](https://github.com/musicworld-rs/core/blob/main/LICENSE)
+
 An independent, clean-room Rust preservation project recreating **Music World** (Com2uS, 2007) — the rhythm game originally pre-installed on the **LG Cookie / Cookie Fresh (GS290)** feature phone.
 
 Every repository under this organization contains **zero copyrighted assets**. To play, bring your own raw compressed `MusicWorld.pxo` (straight off an LG GS290) or `uncompressed.pxo`.
