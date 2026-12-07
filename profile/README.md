@@ -44,6 +44,6 @@ All code is licensed under **Apache-2.0**. Pull requests must never include copy
 
 - **Original Game:** *Music World* by **Com2uS** (2009) — credited team: Mingyu Kim, Jiyoung Shin, Hyungun Cho, and Sarah Choi.
 - **Preservation, Reverse Engineering & Hardware Recordings:** **[Buu342](https://github.com/buu342)** ([Music World RE write-up](https://buu342.me/blog/projects/00-MusicWorldRE.html)).
-- **LG GS290 SoundFont:** **William B. Santos** ([willbsantos.weebly.com](http://willbsantos.weebly.com)), with ongoing refinements by **Buu342**.
+- **LG GS290 SoundFont:** **William B. Santos**, with ongoing refinements by **Buu342**.
 
 *`musicworld-rs` is an unofficial fan preservation project and is not affiliated with, endorsed by, or associated with Com2uS or LG Electronics. All original game assets and trademarks remain the property of their respective owners.*
