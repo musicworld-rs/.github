@@ -25,6 +25,7 @@ Every repository under this organization contains **zero copyrighted assets**. T
 
 ### Honest Notes & Limitations
 
+- **Gameplay & mechanic quirks:** While mechanics are mapped directly from the original binary, some edge-case interactions or device-specific quirks (such as modern high-polling-rate mice/touchscreens vs. the original 2009 resistive screen) may still behave slightly differently occasionally. If you spot anything off, please [report it in Issues](https://github.com/musicworld-rs/core/issues)!
 - **SoundFont MIDI accuracy:** Without hardware `.flac` recordings, live `.sf2` synthesis sounds close to the phone but is not 100% identical — the community GS290 SoundFont is a partial reconstruction and `rustysynth` differs from the phone's internal firmware synth DSP.
 - **WebAssembly frontend (`mw-web`):** Currently supports `.pxo` + optional `.sf2` MIDI drag-and-drop (hardware `.flac` drop support is not wired into the web build yet).
 - **Platform testing:** Primarily tested on Windows desktop and modern Chromium/Firefox browsers; macOS and Linux desktop reports and fixes are very welcome.
